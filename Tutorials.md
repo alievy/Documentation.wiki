@@ -7,3 +7,4 @@
 
 ## Python tutorials:
 * https://www.tutorialspoint.com/python/index.htm
+* https://www.pythontutorial.net/
