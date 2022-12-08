@@ -1,6 +1,6 @@
 # Tutorial Links
 
-## AWS Cloud courses and training
+## AWS courses and training
 * https://skillbuilder.aws/
 * https://github.com/aws-samples
 * [cdkworkshop.com](http://cdkworkshop.com/)
