@@ -13,6 +13,11 @@ Tutorial using Rust for embedded development
 
 * https://apollolabsblog.hashnode.dev/
 
+## Backend
+Introduction writing HTTP CLI client
+
+* https://www.bekk.christmas/post/2022/1/introduction-to-rust
+
 ## Links
 Rust related tutorials.
 
