@@ -18,6 +18,13 @@ Introduction writing HTTP CLI client
 
 * https://www.bekk.christmas/post/2022/1/introduction-to-rust
 
+## Cloud
+
+### Lambda using Rust
+Tutorial using Rust for Lambda development for AWS
+
+* https://betterprogramming.pub/rust-lambda-and-dynamodb-bea841d47cca
+
 ## Links
 Rust related tutorials.
 
